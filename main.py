@@ -8,9 +8,9 @@ and also prints it to stdout.
 import os
 
 SENTENCE = (
-    "refactor: nobody asked for this, but at 3 a.m. I renamed "
-    "everything, moved the rest, and the tests are passing, which "
-    "worries me slightly."
+    "refactor: nobody asked for this, but at 3 a.m. I renamed 47 "
+    "files, deleted 2,000 lines, and the tests are passing, which "
+    "worries me."
 )
 
 
